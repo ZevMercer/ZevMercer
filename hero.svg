@@ -15,15 +15,15 @@
       @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
       .fade { animation: fadeUp .8s ease both; }
       @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+      .shimmer { animation: shimmer 4s ease-in-out infinite; }
+      @keyframes shimmer { 0%, 100% { opacity: 1; } 50% { opacity: .75; } }
     </style>
   </defs>
 
   <rect x="0" y="0" width="900" height="360" rx="20" fill="url(#bg)"/>
 
   <text x="450" y="72" text-anchor="middle" class="label fade" style="animation-delay:.05s">GAME &amp; ANDROID APP DEVELOPER</text>
-
-  <text x="450" y="142" text-anchor="middle" class="name fade" style="animation-delay:.15s">ZEV MERCER</text>
-
+  <text x="450" y="142" text-anchor="middle" class="name fade shimmer" style="animation-delay:.15s">ZEV MERCER</text>
   <text x="450" y="212" text-anchor="middle" class="tagline fade" style="animation-delay:.3s">Building Play Forge, a 2D game engine for Android.</text>
   <text x="450" y="244" text-anchor="middle" class="stack fade" style="animation-delay:.45s">LÖVE2D Native  •  Lua  •  Kotlin  •  Java</text>
 

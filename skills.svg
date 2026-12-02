@@ -6,50 +6,79 @@
       <stop offset="100%" stop-color="#0B0912"/>
     </radialGradient>
     <style>
-      .title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 7px; fill: #FFFFFF; }
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 7px; fill: #FFFFFF; animation: shimmer 4s ease-in-out infinite; }
       .sub { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 600; font-size: 14px; fill: #9CA3AF; }
       .cat { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 3px; fill: #A78BFA; }
       .pill { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 15px; fill: #FFFFFF; }
       .fade { animation: fadeUp .7s ease both; }
-      @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes shimmer { 0%, 100% { opacity: 1; } 50% { opacity: .8; } }
+      .float { animation: floaty 3.6s ease-in-out infinite; }
+      @keyframes floaty { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+      .dot { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .3; } }
     </style>
   </defs>
 
   <rect x="0" y="0" width="900" height="440" rx="20" fill="url(#bg2)"/>
 
-  <text x="450" y="66" text-anchor="middle" class="title">CORE STACK</text>
-  <text x="450" y="94" text-anchor="middle" class="sub">Focused. Only what I use to build.</text>
+  <text x="450" y="66" text-anchor="middle" class="title fade">CORE STACK</text>
+  <text x="450" y="94" text-anchor="middle" class="sub fade" style="animation-delay:.1s">Focused. Only what I use to build.</text>
 
   <!-- GAME CORE centered -->
-  <text x="450" y="152" text-anchor="middle" class="cat">GAME CORE</text>
-  <g class="fade" style="animation-delay:.1s">
+  <g class="fade" style="animation-delay:.2s">
+    <circle cx="384" cy="148" r="3" fill="#A78BFA" class="dot"/>
+    <text x="450" y="152" text-anchor="middle" class="cat">GAME CORE</text>
+    <circle cx="516" cy="148" r="3" fill="#A78BFA" class="dot" style="animation-delay:.6s"/>
+  </g>
+  <g class="fade" style="animation-delay:.25s"><g class="float" style="animation-delay:0s">
     <rect x="307" y="168" width="120" height="44" rx="22" fill="#1E1B2E"/>
     <text x="367" y="196" text-anchor="middle" class="pill">Lua</text>
+  </g></g>
+  <g class="fade" style="animation-delay:.4s"><g class="float" style="animation-delay:.45s">
     <rect x="443" y="168" width="150" height="44" rx="22" fill="#1E1B2E"/>
     <text x="518" y="196" text-anchor="middle" class="pill">LÖVE2D</text>
-  </g>
+  </g></g>
 
   <!-- ANDROID centered -->
-  <text x="450" y="256" text-anchor="middle" class="cat">ANDROID</text>
-  <g class="fade" style="animation-delay:.25s">
+  <g class="fade" style="animation-delay:.55s">
+    <circle cx="392" cy="252" r="3" fill="#A78BFA" class="dot"/>
+    <text x="450" y="256" text-anchor="middle" class="cat">ANDROID</text>
+    <circle cx="508" cy="252" r="3" fill="#A78BFA" class="dot" style="animation-delay:.6s"/>
+  </g>
+  <g class="fade" style="animation-delay:.6s"><g class="float" style="animation-delay:.1s">
     <rect x="121" y="272" width="120" height="44" rx="22" fill="#1E1B2E"/>
     <text x="181" y="300" text-anchor="middle" class="pill">Java</text>
+  </g></g>
+  <g class="fade" style="animation-delay:.75s"><g class="float" style="animation-delay:.55s">
     <rect x="257" y="272" width="130" height="44" rx="22" fill="#1E1B2E"/>
     <text x="322" y="300" text-anchor="middle" class="pill">Kotlin</text>
+  </g></g>
+  <g class="fade" style="animation-delay:.9s"><g class="float" style="animation-delay:1s">
     <rect x="403" y="272" width="200" height="44" rx="22" fill="#1E1B2E"/>
     <text x="503" y="300" text-anchor="middle" class="pill">Jetpack Compose</text>
+  </g></g>
+  <g class="fade" style="animation-delay:1.05s"><g class="float" style="animation-delay:1.45s">
     <rect x="619" y="272" width="160" height="44" rx="22" fill="#1E1B2E"/>
     <text x="699" y="300" text-anchor="middle" class="pill">Android SDK</text>
-  </g>
+  </g></g>
 
   <!-- TOOLS centered -->
-  <text x="450" y="360" text-anchor="middle" class="cat">TOOLS</text>
-  <g class="fade" style="animation-delay:.4s">
+  <g class="fade" style="animation-delay:1.2s">
+    <circle cx="402" cy="356" r="3" fill="#A78BFA" class="dot"/>
+    <text x="450" y="360" text-anchor="middle" class="cat">TOOLS</text>
+    <circle cx="498" cy="356" r="3" fill="#A78BFA" class="dot" style="animation-delay:.6s"/>
+  </g>
+  <g class="fade" style="animation-delay:1.25s"><g class="float" style="animation-delay:.2s">
     <rect x="249" y="376" width="150" height="44" rx="22" fill="#1E1B2E"/>
     <text x="324" y="404" text-anchor="middle" class="pill">CodeAssist</text>
+  </g></g>
+  <g class="fade" style="animation-delay:1.4s"><g class="float" style="animation-delay:.65s">
     <rect x="415" y="376" width="120" height="44" rx="22" fill="#1E1B2E"/>
     <text x="475" y="404" text-anchor="middle" class="pill">GitHub</text>
+  </g></g>
+  <g class="fade" style="animation-delay:1.55s"><g class="float" style="animation-delay:1.1s">
     <rect x="551" y="376" width="100" height="44" rx="22" fill="#1E1B2E"/>
     <text x="601" y="404" text-anchor="middle" class="pill">Git</text>
-  </g>
+  </g></g>
 </svg>
