@@ -1,0 +1,32 @@
+<svg width="900" height="360" viewBox="0 0 900 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Zev Mercer, Game and Android App Developer">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#1E1533"/>
+      <stop offset="55%" stop-color="#12101F"/>
+      <stop offset="100%" stop-color="#0B0912"/>
+    </radialGradient>
+    <style>
+      .label { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 5px; fill: #A78BFA; }
+      .name { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; font-size: 58px; letter-spacing: 4px; fill: #FFFFFF; }
+      .tagline { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 600; font-size: 20px; fill: #EDE9FE; }
+      .stack { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 600; font-size: 15px; letter-spacing: 1px; fill: #9CA3AF; }
+      .focus { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 3px; fill: #D1D5DB; }
+      .pulse { animation: pulse 3s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+      .fade { animation: fadeUp .8s ease both; }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="360" rx="20" fill="url(#bg)"/>
+
+  <text x="450" y="72" text-anchor="middle" class="label fade" style="animation-delay:.05s">GAME &amp; ANDROID APP DEVELOPER</text>
+
+  <text x="450" y="142" text-anchor="middle" class="name fade" style="animation-delay:.15s">ZEV MERCER</text>
+
+  <text x="450" y="212" text-anchor="middle" class="tagline fade" style="animation-delay:.3s">Building Play Forge, a 2D game engine for Android.</text>
+  <text x="450" y="244" text-anchor="middle" class="stack fade" style="animation-delay:.45s">LÖVE2D Native  •  Lua  •  Kotlin  •  Java</text>
+
+  <circle cx="322" cy="296" r="4" fill="#3DDC84" class="pulse"/>
+  <text x="336" y="301" text-anchor="start" class="focus fade" style="animation-delay:.6s">FOCUS: GAME &amp; APP ANDROID</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="44" height="44" viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Email">
+  <defs>
+    <style>
+      .float { animation: float 3s ease-in-out 0.2s infinite; }
+      @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-2px); } }
+    </style>
+  </defs>
+  <g class="float">
+    <rect x="1" y="1" width="42" height="42" rx="12" fill="#1E1B2E"/>
+    <path transform="translate(12,12) scale(0.8333)" fill="#FFFFFF" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/>
+  </g>
+</svg>

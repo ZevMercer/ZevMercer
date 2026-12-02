@@ -1,0 +1,10 @@
+<svg width="900" height="64" viewBox="0 0 900 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Connect">
+  <defs>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 8px; fill: #FFFFFF; animation: fadeUp .8s ease both, glow 3s ease-in-out 1s infinite; }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes glow { 0%, 100% { opacity: 1; } 50% { opacity: .65; } }
+    </style>
+  </defs>
+  <text x="450" y="40" text-anchor="middle" class="title">CONNECT</text>
+</svg>

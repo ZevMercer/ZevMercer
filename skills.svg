@@ -1,0 +1,55 @@
+<svg width="900" height="440" viewBox="0 0 900 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Stack">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="0%" r="100%">
+      <stop offset="0%" stop-color="#171226"/>
+      <stop offset="60%" stop-color="#100D1A"/>
+      <stop offset="100%" stop-color="#0B0912"/>
+    </radialGradient>
+    <style>
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; font-size: 28px; letter-spacing: 7px; fill: #FFFFFF; }
+      .sub { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 600; font-size: 14px; fill: #9CA3AF; }
+      .cat { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 12px; letter-spacing: 3px; fill: #A78BFA; }
+      .pill { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 700; font-size: 15px; fill: #FFFFFF; }
+      .fade { animation: fadeUp .7s ease both; }
+      @keyframes fadeUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="440" rx="20" fill="url(#bg2)"/>
+
+  <text x="450" y="66" text-anchor="middle" class="title">CORE STACK</text>
+  <text x="450" y="94" text-anchor="middle" class="sub">Focused. Only what I use to build.</text>
+
+  <!-- GAME CORE centered -->
+  <text x="450" y="152" text-anchor="middle" class="cat">GAME CORE</text>
+  <g class="fade" style="animation-delay:.1s">
+    <rect x="307" y="168" width="120" height="44" rx="22" fill="#1E1B2E"/>
+    <text x="367" y="196" text-anchor="middle" class="pill">Lua</text>
+    <rect x="443" y="168" width="150" height="44" rx="22" fill="#1E1B2E"/>
+    <text x="518" y="196" text-anchor="middle" class="pill">LÖVE2D</text>
+  </g>
+
+  <!-- ANDROID centered -->
+  <text x="450" y="256" text-anchor="middle" class="cat">ANDROID</text>
+  <g class="fade" style="animation-delay:.25s">
+    <rect x="121" y="272" width="120" height="44" rx="22" fill="#1E1B2E"/>
+    <text x="181" y="300" text-anchor="middle" class="pill">Java</text>
+    <rect x="257" y="272" width="130" height="44" rx="22" fill="#1E1B2E"/>
+    <text x="322" y="300" text-anchor="middle" class="pill">Kotlin</text>
+    <rect x="403" y="272" width="200" height="44" rx="22" fill="#1E1B2E"/>
+    <text x="503" y="300" text-anchor="middle" class="pill">Jetpack Compose</text>
+    <rect x="619" y="272" width="160" height="44" rx="22" fill="#1E1B2E"/>
+    <text x="699" y="300" text-anchor="middle" class="pill">Android SDK</text>
+  </g>
+
+  <!-- TOOLS centered -->
+  <text x="450" y="360" text-anchor="middle" class="cat">TOOLS</text>
+  <g class="fade" style="animation-delay:.4s">
+    <rect x="249" y="376" width="150" height="44" rx="22" fill="#1E1B2E"/>
+    <text x="324" y="404" text-anchor="middle" class="pill">CodeAssist</text>
+    <rect x="415" y="376" width="120" height="44" rx="22" fill="#1E1B2E"/>
+    <text x="475" y="404" text-anchor="middle" class="pill">GitHub</text>
+    <rect x="551" y="376" width="100" height="44" rx="22" fill="#1E1B2E"/>
+    <text x="601" y="404" text-anchor="middle" class="pill">Git</text>
+  </g>
+</svg>
